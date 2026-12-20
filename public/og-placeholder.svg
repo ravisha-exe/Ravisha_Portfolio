@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Ravisha Rathod portfolio</title>
+  <desc id="desc">Developer and AI/ML engineer portfolio social preview.</desc>
+  <rect width="1200" height="630" fill="#08090B"/>
+  <circle cx="935" cy="90" r="280" fill="#20E0C0" opacity="0.08"/>
+  <circle cx="1030" cy="520" r="210" fill="#9580FF" opacity="0.08"/>
+  <path d="M80 500H1120" stroke="#F4F6F8" stroke-opacity="0.12"/>
+  <circle cx="92" cy="96" r="8" fill="#20E0C0"/>
+  <text x="80" y="250" fill="#F4F6F8" font-family="Arial, sans-serif" font-size="68" font-weight="700">Ravisha Rathod</text>
+  <text x="84" y="330" fill="#20E0C0" font-family="Arial, sans-serif" font-size="28">Developer · AI/ML · Web experiences</text>
+  <text x="84" y="548" fill="#9299A3" font-family="Arial, sans-serif" font-size="22">Building useful intelligence into the web.</text>
+</svg>
